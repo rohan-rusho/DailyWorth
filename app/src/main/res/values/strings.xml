@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">DailyWorth</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="income">Income</string>
+    <string name="expense">Expense</string>
+    <string name="transactions">Transactions</string>
+    <string name="calculator">Calculator</string>
+    <string name="insights">Insights</string>
+    <string name="settings">Settings</string>
+</resources>
